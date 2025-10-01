@@ -1,0 +1,6 @@
+*.tmp
+*.class
+*.log
+.vscode/
+.vscode/ .vscode/
+vscode/
